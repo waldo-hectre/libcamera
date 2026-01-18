@@ -502,7 +502,7 @@ ControlValue CaptureScript::parseScalarControl(const ControlId *id,
 		break;
 	}
 	case ControlTypeString: {
-		value.set<std::string>(repr);
+		value.set<std::string_view>(repr);
 		break;
 	}
 	default:
@@ -576,10 +576,6 @@ ControlValue CaptureScript::parseArrayControl(const ControlId *id,
 			values.push_back(strtof(s.c_str(), NULL));
 
 		value = Span<const float>(values.data(), values.size());
-		break;
-	}
-	case ControlTypeString: {
-		value = Span<const std::string>(repr.data(), repr.size());
 		break;
 	}
 	default:

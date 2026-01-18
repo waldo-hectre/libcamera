@@ -3,13 +3,16 @@
 conf_files = files([
     'imx219.json',
     'imx219_noir.json',
+    'imx283.json',
     'imx290.json',
     'imx283.json',
     'imx294.json',
     'imx296.json',
     'imx296_mono.json',
+    'imx335.json',
     'imx378.json',
     'imx415.json',
+    'imx415_b0569.json',
     'imx462.json',
     'imx477.json',
     'imx477_noir.json',
@@ -29,6 +32,10 @@ conf_files = files([
     'ov9281_mono.json',
     'se327m12.json',
     'uncalibrated.json',
+    'vd55g1.json',
+    'vd55g1_mono.json',
+    'vd56g3.json',
+    'vd56g3_mono.json',
 ])
 
 install_data(conf_files,
